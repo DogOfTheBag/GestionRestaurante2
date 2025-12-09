@@ -68,6 +68,10 @@ public class MainActivity extends AppCompatActivity {
         recyclerMesa.setAdapter(adapter);
     }
 
+    /*esta funcion onResume basicamente nos permite recuperar la información de la MainActivity una vez salimos de
+    * la pantalla de la mesa. De normal, al volver de la otra actividad, no se habria guardado ningun cambio y estaria
+    * todo a 0
+    *  el notifyDataSetChanged hace que todo se vuelva a pintar en la actividad, de forma que se actualizan los datos al volver*/
     @Override
     protected void onResume() {
         super.onResume();

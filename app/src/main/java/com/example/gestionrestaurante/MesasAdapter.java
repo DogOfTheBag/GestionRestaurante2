@@ -12,7 +12,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import java.util.ArrayList;
-
+// la clase normal del Recyclcer view, nada nuevo, todo adaptado para el ejercicio actual
 public class MesasAdapter extends RecyclerView.Adapter<MesasAdapter.MesaViewHolder> {
     private ArrayList<Mesa> listaMesas;
     private LayoutInflater inflater;
@@ -62,7 +62,7 @@ public class MesasAdapter extends RecyclerView.Adapter<MesasAdapter.MesaViewHold
     public int getItemCount() {
         return listaMesas.size();
     }
-
+        //lo que luego representaremos en el listado de mesas, el nombre, cuenta y numPlatos
     public class MesaViewHolder extends RecyclerView.ViewHolder{
         TextView txtNombre, txtMesaPlatos, txtMesaTotal;
         public MesaViewHolder(@NonNull View itemView){

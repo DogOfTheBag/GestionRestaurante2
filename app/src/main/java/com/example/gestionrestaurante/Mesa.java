@@ -9,6 +9,7 @@ public class Mesa {
     private final int MIN_PLATOS = 0;
     private double cuentaTotal;
     private int numPlatos;
+    //este arrayList lo vamos a usar para guardar los platos pedidos para borrarlos despues
     private ArrayList<Plato> pedidos = new ArrayList<>();
 
 
@@ -19,7 +20,7 @@ public class Mesa {
         numPlatos = 0;
         cuentaTotal = 0;
     }
-
+    //igual que la que hicimos pero cuando añadimos le metemos al arraylist el plato pedido
     public int agregarPlato(Plato p){
         if (numPlatos >= MAX_PLATOS) {
             return -1;
@@ -28,7 +29,7 @@ public class Mesa {
         numPlatos++;
         return numPlatos;
     }
-
+    //lo mismo pero eliminando
     public int eliminarPlato(int index){
         if (numPlatos <= MIN_PLATOS) {
             return -1;
